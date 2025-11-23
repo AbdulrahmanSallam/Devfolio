@@ -1,0 +1,55 @@
+@use "variables" as *;
+
+@mixin bgImage($urlPath: "../../assests/images/trees.jpg") {
+  background: linear-gradient(rgba($blue, 0.7), rgba($blue, 0.7)),
+    url($urlPath) center/ cover no-repeat fixed;
+}
+
+@mixin icon($width: 40px, $color: $black, $fontSize: 1rem) {
+  width: $width;
+  height: $width;
+  border-radius: 50%;
+  color: $color;
+  line-height: $width;
+  font-size: $fontSize;
+}
+
+@mixin iconContainer(
+  $width: 40px,
+  $color: $black,
+  $fontSize: 1rem,
+  $shadowColor: $blue,
+  $shadowSpread: 10px
+) {
+
+  @include icon($width:$width, $fontSize:$fontSize, $color:$color);
+
+  box-shadow: 0 0 0 $shadowSpread $shadowColor;
+  transition: box-shadow $timingAnimation, background-color $timingAnimation, color $timingAnimation;
+}
+
+@mixin iconHover($shadowSpread: 10px) {
+  background-color: $blue;
+  color: $white;
+  box-shadow: 0 0 0 $shadowSpread $lightShadowColor;
+}
+
+
+@mixin navbarVariable($color, $colorRGB) {
+  --bs-navbar-brand-color: #{$color};
+  --bs-navbar-color: #{$color};
+  --bs-emphasis-color-rgb: #{$colorRGB};
+  --bs-navbar-hover-color: #{$color};
+  --bs-navbar-brand-hover-color: #{$color};
+}
+
+@mixin changeNavbar($bgColor, $paddingY,$color, $colorRGB){
+  @include navbarVariable($color: $color, $colorRGB: $colorRGB);
+  background-color: $bgColor;
+  padding-block: $paddingY;
+  .nav-link {
+    &::before {
+      background-color: $color;
+    }
+  }
+}

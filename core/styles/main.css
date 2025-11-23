@@ -1,0 +1,322 @@
+.go-to-top {
+  right: 20px;
+  bottom: 40px;
+  z-index: 99;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  line-height: 40px;
+  font-size: 1.2rem;
+}
+
+.text-white {
+  color: #fff !important;
+}
+
+.text-black {
+  color: #1e1e1e !important;
+}
+
+.text-light {
+  color: #585858 !important;
+}
+
+.progress,
+.progress-stacked {
+  --bs-progress-border-radius: none;
+}
+
+p {
+  color: #585858;
+}
+
+.underlineHeading {
+  font-size: 2rem;
+  position: relative;
+}
+.underlineHeading::before {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 6.25rem;
+  height: 3px;
+  background-color: #0078ff;
+}
+
+.title {
+  margin-bottom: 4.5rem;
+}
+.title::before {
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: calc(50% - 20px);
+  width: 2.5rem;
+  height: 3px;
+  background-color: #0078ff;
+}
+.title h2 {
+  font-size: 3rem;
+}
+
+.go-to-top {
+  right: 20px;
+  bottom: 20px;
+  background-color: #0078ff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  color: #fff;
+  line-height: 45px;
+  font-size: 1.2rem;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  color: #1e1e1e;
+}
+
+.defaultNav {
+  --bs-navbar-brand-color: #fff;
+  --bs-navbar-color: #fff;
+  --bs-emphasis-color-rgb: 255, 255, 255;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-brand-hover-color: #fff;
+  background-color: transparent;
+  padding-block: 1.4rem;
+}
+.defaultNav .nav-link::before {
+  background-color: #fff;
+}
+
+.secondNav {
+  --bs-navbar-brand-color: #0078ff;
+  --bs-navbar-color: #0078ff;
+  --bs-emphasis-color-rgb: 0, 120, 255;
+  --bs-navbar-hover-color: #0078ff;
+  --bs-navbar-brand-hover-color: #0078ff;
+  background-color: #fff;
+  padding-block: 0.5rem;
+}
+.secondNav .nav-link::before {
+  background-color: #0078ff;
+}
+
+.navbar {
+  --bs-navbar-nav-link-padding-x: 0rem;
+  transition: background-color 0.5s, padding-block 0.5s;
+}
+.navbar .logo {
+  transition: color 0.5s;
+}
+.navbar .nav-link {
+  position: relative;
+  transition: color 0.5s;
+}
+.navbar .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  transition: width 0.5s, background-color 0.5s;
+}
+.navbar .nav-link.active::before {
+  width: 2.2rem;
+}
+.navbar .nav-link:hover::before {
+  width: 2.2rem;
+}
+
+.home {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../assests/images/hero-bg.jpg") center/cover no-repeat fixed;
+}
+.home h1 {
+  font-size: 2.5rem;
+}
+.home span {
+  font-size: 1.5rem;
+}
+@media (width > 768px) {
+  .home h1 {
+    font-size: 3.5rem;
+  }
+  .home span {
+    font-size: 2.2rem;
+  }
+}
+
+.about {
+  background-color: #f5f5f5;
+  padding-block: 4.5rem;
+}
+.about .box {
+  padding-block: 4rem;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+@media (width < 576px) {
+  .about .box {
+    padding-block: 2.5rem;
+  }
+}
+
+.services {
+  background-color: #f5f5f5;
+  padding-bottom: 4.5rem;
+}
+.services .item {
+  padding: 2rem 1rem;
+  box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+.services .item .ico-container {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  color: #1e1e1e;
+  line-height: 100px;
+  font-size: 2.5rem;
+  box-shadow: 0 0 0 10px #0078ff;
+  transition: box-shadow 0.5s, background-color 0.5s, color 0.5s;
+}
+.services .item h3 {
+  font-size: 1.4rem;
+}
+.services .item:hover .ico-container {
+  background-color: #0078ff;
+  color: #fff;
+  box-shadow: 0 0 0 10px #cde1f8;
+}
+
+.testmonial {
+  background: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url("../../assests/images/counters-bg.jpg") center/cover no-repeat fixed;
+  padding-block: 4.5rem;
+}
+.testmonial .item .ico-container {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  color: #fff;
+  line-height: 70px;
+  font-size: 2rem;
+  box-shadow: 0 0 0 10px #fff;
+  transition: box-shadow 0.5s, background-color 0.5s, color 0.5s;
+}
+.testmonial .item--counter {
+  font-size: 2rem;
+}
+
+.portfolio {
+  background-color: #f5f5f5;
+  padding: 4.5rem 0 2.25rem;
+}
+.portfolio .card {
+  box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+.portfolio .card--img {
+  transition: transform 0.5s;
+}
+.portfolio .card--left p {
+  font-size: 0.8rem;
+}
+.portfolio .card--left p :nth-child(1) {
+  color: #0078ff;
+}
+.portfolio .card:hover .card--img {
+  transform: scale(1.2);
+}
+
+.slider {
+  background: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url("../../assests/images/trees.jpg") center/cover no-repeat fixed;
+  padding-block: 5.85rem;
+}
+.slider--content {
+  width: 95%;
+  margin-inline: auto;
+}
+@media (width > 768px) {
+  .slider--content {
+    width: 80%;
+  }
+}
+@media (width > 992px) {
+  .slider--content {
+    width: 60%;
+  }
+}
+.slider--img {
+  width: 150px !important;
+  height: 150px;
+}
+
+.blog {
+  background-color: #f5f5f5;
+  padding-block: 4.5rem 5.4rem;
+}
+.blog .span-badge {
+  background-color: #0078ff;
+  color: #fff;
+  padding: 0.3rem 0.7rem;
+  border-radius: 10px;
+}
+.blog .footer-left :nth-child(1) {
+  width: 35px;
+  height: 35px;
+}
+.blog .footer-left :nth-child(2) {
+  cursor: pointer;
+  transition: color 0.5s;
+}
+.blog .footer-left :nth-child(2):hover {
+  color: #0078ff;
+}
+.blog .footer-right {
+  color: #585858;
+}
+
+.contact {
+  background: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url("../../assests/images/trees.jpg") center/cover no-repeat fixed;
+  padding: 8.1rem 0 2.25rem;
+}
+.contact .box {
+  padding-block: 4rem;
+}
+.contact--left .textarea {
+  height: 150px;
+}
+.contact--left .form--submit {
+  background-color: #0078ff;
+  padding: 1rem 2rem;
+  transition: box-shadow 0.5s, background-color 0.5s;
+}
+.contact--left .form--submit:hover {
+  background-color: #0062d3;
+  color: #fff;
+  box-shadow: 0 0 0 5px #cde1f8;
+}
+.contact--right .icon {
+  color: #0078ff;
+}
+.contact--right .ico-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #1e1e1e;
+  line-height: 40px;
+  font-size: 1.4rem;
+  box-shadow: 0 0 0 2px #0078ff;
+  transition: box-shadow 0.5s, background-color 0.5s, color 0.5s;
+}
+.contact--right .ico-container:hover {
+  background-color: #0078ff;
+  color: #fff;
+  box-shadow: 0 0 0 5px #cde1f8;
+}
+@media (width < 576px) {
+  .contact .box {
+    padding-block: 2.5em;
+  }
+}/*# sourceMappingURL=main.css.map */
